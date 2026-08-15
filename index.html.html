@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Split">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F5EFE4">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Split Mode</title>
+<style>
+:root{
+ --crema:#F5EFE4; --crema2:#EFE7D8; --bosque:#1F3A2E; --bosque2:#2F5344;
+ --texto:#26302A; --medio:#6B7268; --tenue:#A8A79A; --linea:#DFD5C2;
+ --acento:#B85C2C;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{color-scheme:light;}
+body{
+ margin:0 auto; max-width:620px; background:var(--crema); color:var(--texto);
+ font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;
+ -webkit-font-smoothing:antialiased; font-size:16px;
+ padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 34px);
+}
+button{font-family:inherit;color:inherit;}
+
+/* ---------- cabecera ---------- */
+header{padding:26px 22px 0;}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+ color:var(--tenue);}
+h1{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;
+ font-size:42px;line-height:1;letter-spacing:-.02em;color:var(--bosque);margin:9px 0 0;}
+.hoyfila{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;
+ margin-top:12px;padding-bottom:16px;border-bottom:1px solid var(--linea);}
+.hoyfila .f{font-size:14.5px;color:var(--medio);}
+.marcador{font-family:Georgia,serif;font-size:30px;font-weight:700;color:var(--bosque);
+ line-height:1;white-space:nowrap;}
+.marcador small{font-size:15px;font-weight:400;color:var(--tenue);}
+
+/* ---------- tabs ---------- */
+nav{display:flex;gap:7px;padding:16px 22px 0;}
+nav button{flex:1;background:transparent;border:1.5px solid var(--linea);border-radius:999px;
+ padding:10px 0;font-size:14px;font-weight:600;color:var(--medio);cursor:pointer;
+ transition:background .15s,color .15s,border-color .15s;}
+nav button.on{background:var(--bosque);border-color:var(--bosque);color:var(--crema);}
+nav button:focus-visible{outline:2px solid var(--acento);outline-offset:2px;}
+
+main{padding:20px 22px 0;}
+.vista{display:none;} .vista.on{display:block;}
+.pista{font-size:14px;color:var(--medio);margin:0 0 16px;line-height:1.55;}
+.rotulo{font-family:Georgia,serif;font-style:italic;font-size:20px;color:var(--bosque);
+ margin:0 0 4px;}
+
+/* ---------- hoy ---------- */
+.bloques{list-style:none;margin:0;padding:0;}
+.bloques li{margin-bottom:10px;}
+.bq{width:100%;display:flex;align-items:center;gap:13px;cursor:pointer;text-align:left;
+ background:transparent;border:1.5px solid var(--linea);border-radius:14px;padding:17px 16px;
+ transition:background .18s,border-color .18s;}
+.bq .tick{width:22px;height:22px;border:2px solid var(--tenue);border-radius:50%;flex:none;
+ display:flex;align-items:center;justify-content:center;transition:all .18s;}
+.bq .tick svg{width:12px;height:12px;opacity:0;transition:opacity .18s;}
+.bq .nom{flex:1;font-size:17px;font-weight:600;}
+.bq .val{font-family:Georgia,serif;font-size:16px;color:var(--medio);white-space:nowrap;}
+.bq.ok{background:var(--bosque);border-color:var(--bosque);}
+.bq.ok .nom,.bq.ok .val{color:var(--crema);}
+.bq.ok .val{opacity:.75;}
+.bq.ok .tick{background:var(--crema);border-color:var(--crema);}
+.bq.ok .tick svg{opacity:1;}
+.bq:focus-visible{outline:2px solid var(--acento);outline-offset:2px;}
+
+.cierre{margin-top:20px;padding-top:15px;border-top:1px solid var(--linea);
+ font-family:Georgia,serif;font-style:italic;font-size:17px;color:var(--medio);}
+.cierre b{font-style:normal;font-weight:700;color:var(--bosque);}
+
+.descanso{text-align:center;padding:54px 20px;border:1.5px dashed var(--linea);border-radius:16px;}
+.descanso p{font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:30px;
+ color:var(--bosque);margin:0 0 10px;}
+.descanso small{font-size:14.5px;color:var(--medio);line-height:1.55;}
+
+/* ---------- semana ---------- */
+.barras{list-style:none;margin:0;padding:0;}
+.barras li{margin-bottom:17px;}
+.bl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px;}
+.bl b{font-size:16px;font-weight:600;}
+.bl span{font-family:Georgia,serif;font-size:16px;color:var(--medio);}
+.bl span i{font-style:normal;font-size:13.5px;color:var(--tenue);
+ font-family:-apple-system,Helvetica,Arial,sans-serif;}
+.riel{height:10px;background:var(--crema2);border:1px solid var(--linea);border-radius:6px;
+ overflow:hidden;}
+.riel i{display:block;height:100%;background:var(--bosque);border-radius:5px;
+ transition:width .35s cubic-bezier(.4,0,.2,1);}
+.riel.lleno i{background:var(--acento);}
+.corridas{margin-top:24px;padding-top:16px;border-top:1px solid var(--linea);
+ display:flex;align-items:center;gap:12px;}
+.corridas b{font-size:16px;font-weight:600;}
+.corridas .pts{display:flex;gap:9px;margin-left:auto;}
+.corridas .pt{width:15px;height:15px;border-radius:50%;border:2px solid var(--tenue);}
+.corridas .pt.ok{background:var(--acento);border-color:var(--acento);}
+.corridas .n{font-family:Georgia,serif;font-size:16px;color:var(--medio);}
+
+/* ---------- mes ---------- */
+.mesbloque{margin-bottom:26px;}
+.mesbloque h3{font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:19px;
+ color:var(--bosque);margin:0 0 10px;}
+.rej{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;}
+.dowl{font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--tenue);text-align:center;
+ text-transform:uppercase;padding-bottom:3px;}
+.dia{aspect-ratio:1;border:1.5px solid var(--linea);border-radius:10px;
+ display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;
+ font-size:15px;color:var(--texto);}
+.dia.full{background:var(--bosque);border-color:var(--bosque);color:var(--crema);font-weight:700;}
+.dia.off{border-style:dashed;color:var(--tenue);}
+.dia.hoy{border-color:var(--acento);border-width:2.5px;}
+.dia.vacio{border:none;}
+.leyenda{display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;color:var(--medio);margin-top:2px;}
+.leyenda span{display:flex;align-items:center;gap:7px;}
+.leyenda i{width:14px;height:14px;border-radius:5px;}
+
+/* ---------- pie ---------- */
+footer{padding:24px 22px 0;margin-top:28px;border-top:1px solid var(--linea);
+ font-size:14px;color:var(--medio);line-height:1.65;}
+footer p{margin:0 0 12px;}
+footer b{color:var(--bosque);font-weight:700;}
+.reset{background:transparent;border:1.5px solid var(--linea);color:var(--medio);
+ font-size:13px;font-weight:600;padding:11px 18px;border-radius:999px;cursor:pointer;}
+.reset:hover{border-color:var(--acento);color:var(--acento);}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Plan de entrenamiento</div>
+  <h1>Split Mode.</h1>
+  <div class="hoyfila">
+    <span class="f" id="fechahoy"></span>
+    <span class="marcador" id="marcador"></span>
+  </div>
+</header>
+
+<nav>
+  <button class="on" data-v="hoy">Hoy</button>
+  <button data-v="semana">Semana</button>
+  <button data-v="mes">Mes</button>
+</nav>
+
+<main>
+  <section class="vista on" id="v-hoy"></section>
+  <section class="vista" id="v-semana"></section>
+  <section class="vista" id="v-mes"></section>
+</main>
+
+<footer>
+  <p><b>Cómo repartir los sets.</b> Diez sets son tres ejercicios: 4 + 3 + 3.
+  Cinco sets son dos: 3 + 2. Deja una o dos repeticiones en reserva en cada serie.</p>
+  <p>Lo que marcas se guarda solo en este dispositivo.</p>
+  <button class="reset" id="reset">Borrar todo lo marcado</button>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var CLAVE="split-upper-v1";
+  var DIA=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
+  var MES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto",
+           "septiembre","octubre","noviembre","diciembre"];
+
+  var PLAN=[
+    {nombre:"Descanso total",   bl:[]},
+    {nombre:"Pecho y tríceps",  bl:[["Pecho",10],["Tríceps",5],["Correr",0]]},
+    {nombre:"Espalda y bíceps", bl:[["Espalda",10],["Bíceps",10]]},
+    {nombre:"Hombro y brazos",  bl:[["Hombro",10],["Bíceps",5],["Tríceps",5]]},
+    {nombre:"Espalda y correr", bl:[["Espalda",10],["Correr",0]]},
+    {nombre:"Pecho y tríceps",  bl:[["Pecho",10],["Tríceps",5],["Correr",0]]},
+    {nombre:"Hombro y brazos",  bl:[["Hombro",10],["Bíceps",5],["Tríceps",5]]}
+  ];
+  var DUR=["","1 h 25","1 h 10","1 h 10","1 h 10","1 h 25","1 h 10"];
+  var MUSC=["Pecho","Espalda","Hombro","Bíceps","Tríceps"];
+  var INICIO=new Date(2026,7,17), FIN=new Date(2026,8,17);
+
+  var datos={};
+  try{ datos=JSON.parse(localStorage.getItem(CLAVE)||"{}"); }catch(e){ datos={}; }
+  function guardar(){ try{ localStorage.setItem(CLAVE,JSON.stringify(datos)); }catch(e){} }
+
+  function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
+  function dow(d){return (d.getDay()+6)%7;}
+  function hecho(k,i){return !!(datos[k]&&datos[k][i]);}
+  function alternar(k,i){
+    if(!datos[k]) datos[k]={};
+    if(datos[k][i]) delete datos[k][i]; else datos[k][i]=1;
+    if(!Object.keys(datos[k]).length) delete datos[k];
+    guardar();
+  }
+  var hoy=new Date(); hoy.setHours(0,0,0,0);
+  var CHECK='<svg viewBox="0 0 12 12" fill="none" stroke="#1F3A2E" stroke-width="2.6" '
+          +'stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.4 4.6 9 10 3"/></svg>';
+
+  function pintarHoy(){
+    var k=iso(hoy), w=dow(hoy), p=PLAN[w];
+    var el=document.getElementById("v-hoy"), mk=document.getElementById("marcador");
+
+    if(!p.bl.length){
+      mk.innerHTML='&mdash;';
+      el.innerHTML='<div class="descanso"><p>Descanso.</p>'
+        +'<small>Hoy no toca nada. Mañana: pecho 10 sets, tríceps 5 y los 5 km.</small></div>';
+      return;
+    }
+    var sets=0, listos=0;
+    var lis=p.bl.map(function(b,i){
+      sets+=b[1];
+      var ok=hecho(k,i); if(ok) listos++;
+      return '<li><button class="bq'+(ok?" ok":"")+'" data-i="'+i+'">'
+        +'<span class="tick">'+CHECK+'</span><span class="nom">'+b[0]+'</span>'
+        +'<span class="val">'+(b[1]?b[1]+" sets":"5 km")+'</span></button></li>';
+    }).join("");
+
+    mk.innerHTML=listos+'<small>/'+p.bl.length+'</small>';
+    el.innerHTML='<p class="rotulo">'+p.nombre+'</p>'
+      +'<p class="pista">'+sets+' sets · '+DUR[w]+' aprox. Toca cada bloque cuando lo termines.</p>'
+      +'<ul class="bloques">'+lis+'</ul>'
+      +'<p class="cierre">'+(listos===p.bl.length
+        ? 'Sesión <b>completa</b>. Bien ahí.'
+        : 'Te faltan <b>'+(p.bl.length-listos)+'</b> de '+p.bl.length+'.')+'</p>';
+
+    el.querySelectorAll(".bq").forEach(function(b){
+      b.addEventListener("click",function(){
+        alternar(k,+b.dataset.i); pintarHoy(); pintarSemana(); pintarMes();
+      });
+    });
+  }
+
+  function lunesDe(d){var l=new Date(d); l.setDate(l.getDate()-dow(d)); l.setHours(0,0,0,0); return l;}
+
+  function pintarSemana(){
+    var l=lunesDe(hoy), acum={}, meta={}, corr=[];
+    MUSC.forEach(function(m){acum[m]=0;meta[m]=0;});
+    for(var i=0;i<7;i++){
+      var d=new Date(l); d.setDate(l.getDate()+i);
+      var k=iso(d), p=PLAN[dow(d)];
+      p.bl.forEach(function(b,j){
+        if(b[1]===0){ corr.push(hecho(k,j)); return; }
+        meta[b[0]]+=b[1];
+        if(hecho(k,j)) acum[b[0]]+=b[1];
+      });
+    }
+    var filas=MUSC.map(function(m){
+      var pct=meta[m]?Math.round(acum[m]/meta[m]*100):0;
+      return '<li><div class="bl"><b>'+m+'</b><span>'+acum[m]+' <i>de '+meta[m]+' sets</i></span></div>'
+        +'<div class="riel'+(pct>=100?" lleno":"")+'"><i style="width:'+pct+'%"></i></div></li>';
+    }).join("");
+    var pts=corr.map(function(c){return '<span class="pt'+(c?" ok":"")+'"></span>';}).join("");
+    var nc=corr.filter(Boolean).length;
+    var f=new Date(l); f.setDate(l.getDate()+6);
+    document.getElementById("v-semana").innerHTML=
+      '<p class="rotulo">Del '+l.getDate()+' de '+MES[l.getMonth()]+' al '+f.getDate()
+      +' de '+MES[f.getMonth()]+'</p>'
+      +'<p class="pista">La meta es llegar a 20 sets en cada músculo.</p>'
+      +'<ul class="barras">'+filas+'</ul>'
+      +'<div class="corridas"><b>Corridas de 5 km</b><span class="pts">'+pts+'</span>'
+      +'<span class="n">'+nc+' de '+corr.length+'</span></div>';
+  }
+
+  function pintarMes(){
+    var out="", d=new Date(INICIO), acum="", pad=dow(INICIO), mes=INICIO.getMonth();
+    var cab=["L","M","M","J","V","S","D"].map(function(x){return '<div class="dowl">'+x+'</div>';}).join("");
+    function cerrar(m,pd,html){
+      var v=""; for(var i=0;i<pd;i++) v+='<div class="dia vacio"></div>';
+      return '<div class="mesbloque"><h3>'+MES[m].charAt(0).toUpperCase()+MES[m].slice(1)
+        +'</h3><div class="rej">'+cab+v+html+'</div></div>';
+    }
+    while(d<=FIN){
+      if(d.getMonth()!==mes){ out+=cerrar(mes,pad,acum); mes=d.getMonth(); pad=dow(d); acum=""; }
+      var k=iso(d), p=PLAN[dow(d)], cls="dia";
+      if(!p.bl.length) cls+=" off";
+      else if(p.bl.every(function(b,j){return hecho(k,j);})) cls+=" full";
+      if(iso(d)===iso(hoy)) cls+=" hoy";
+      acum+='<div class="'+cls+'">'+d.getDate()+'</div>';
+      d.setDate(d.getDate()+1);
+    }
+    out+=cerrar(mes,pad,acum);
+    document.getElementById("v-mes").innerHTML=
+      '<p class="pista">Del 17 de agosto al 17 de septiembre. El día se pinta de verde cuando terminas la sesión completa.</p>'
+      +out
+      +'<div class="leyenda">'
+      +'<span><i style="background:var(--bosque)"></i>Sesión completa</span>'
+      +'<span><i style="border:1.5px dashed var(--linea)"></i>Descanso</span>'
+      +'<span><i style="border:2.5px solid var(--acento)"></i>Hoy</span></div>';
+  }
+
+  document.getElementById("fechahoy").textContent=
+    DIA[dow(hoy)]+" "+hoy.getDate()+" de "+MES[hoy.getMonth()];
+
+  document.querySelectorAll("nav button").forEach(function(b){
+    b.addEventListener("click",function(){
+      document.querySelectorAll("nav button").forEach(function(x){x.classList.remove("on");});
+      document.querySelectorAll(".vista").forEach(function(x){x.classList.remove("on");});
+      b.classList.add("on");
+      document.getElementById("v-"+b.dataset.v).classList.add("on");
+    });
+  });
+  document.getElementById("reset").addEventListener("click",function(){
+    if(confirm("¿Borrar todo lo marcado?")){ datos={}; guardar(); pintarHoy(); pintarSemana(); pintarMes(); }
+  });
+
+  pintarHoy(); pintarSemana(); pintarMes();
+})();
+</script>
+</body>
+</html>
